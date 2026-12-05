@@ -1,0 +1,46 @@
+{
+  "day": "2026-07-14",
+  "enterprise_id": "1001",
+  "organization_id": "2002",
+  "repo_id": 900000020,
+  "repo_owner_name": "octodemo-metrics",
+  "repo_name": "example-service-epsilon",
+  "repo_visibility": "INTERNAL",
+  "pull_requests": {
+    "total_reviewed": 1,
+    "total_created": 1,
+    "total_created_by_copilot": 0,
+    "total_reviewed_by_copilot": 0,
+    "total_merged": 2,
+    "median_minutes_to_merge": 1368.26,
+    "total_suggestions": 0,
+    "total_applied_suggestions": 0,
+    "total_merged_created_by_copilot": 0,
+    "total_copilot_suggestions": 0,
+    "total_copilot_applied_suggestions": 0,
+    "total_merged_reviewed_by_copilot": 0,
+    "copilot_suggestions_by_comment_type": []
+  },
+  "pull_request_review_times": [
+    {
+      "authored_by": "human",
+      "reviewed_by": "human",
+      "total_merged": 2,
+      "median_minutes_ready_to_first_review": 693.31,
+      "p90_minutes_ready_to_first_review": 1244.14,
+      "median_minutes_first_to_final_review": 0,
+      "p90_minutes_first_to_final_review": 0,
+      "median_minutes_final_review_to_merge": 674.95,
+      "p90_minutes_final_review_to_merge": 1213.66
+    }
+  ],
+  "copilot_code_review": {
+    "total_comments_evaluated": 0,
+    "total_comments_addressed": 0,
+    "review_comments_by_severity": [],
+    "review_comments_by_review_tier": [],
+    "review_comments_by_comment_type": [],
+    "review_comments_by_customization": [],
+    "total_merged_no_human_change_request_after_review": 0
+  }
+}
