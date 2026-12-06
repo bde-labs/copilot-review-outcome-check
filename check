@@ -1,0 +1,13 @@
+#!/bin/sh
+set -eu
+case "$0" in
+  */*) cd "${0%/*}" ;;
+  *) cd . ;;
+esac
+export PYTHONDONTWRITEBYTECODE=1
+python3 -B -m unittest discover -s tests -t .
+python3 -B -m copilot_review_outcome_check samples/delta.json >/dev/null 2>&1
+python3 -B -m copilot_review_outcome_check samples/epsilon.json >/dev/null 2>&1
+status=0
+python3 -B -m copilot_review_outcome_check samples/addressed-exceeds.json >/dev/null 2>&1 || status=$?
+[ "$status" -eq 1 ]

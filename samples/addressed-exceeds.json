@@ -1,0 +1,96 @@
+{
+  "day": "2026-07-14",
+  "organization_id": "3003",
+  "enterprise_id": "",
+  "repo_id": 900000010,
+  "repo_owner_name": "octodemo-metrics",
+  "repo_name": "example-service-delta",
+  "repo_visibility": "PRIVATE",
+  "pull_requests": {
+    "total_reviewed": 1,
+    "total_created": 0,
+    "total_created_by_copilot": 0,
+    "total_reviewed_by_copilot": 1,
+    "total_merged": 2,
+    "median_minutes_to_merge": 1332.96,
+    "total_suggestions": 1,
+    "total_applied_suggestions": 2,
+    "total_merged_created_by_copilot": 1,
+    "median_minutes_to_merge_copilot_authored": 1329.47,
+    "total_copilot_suggestions": 1,
+    "total_copilot_applied_suggestions": 2,
+    "total_merged_reviewed_by_copilot": 2,
+    "median_minutes_to_merge_copilot_reviewed": 1332.96,
+    "copilot_suggestions_by_comment_type": [
+      {
+        "comment_type": "documentation",
+        "total_copilot_suggestions": 1,
+        "total_copilot_applied_suggestions": 1
+      },
+      {
+        "comment_type": "spelling",
+        "total_copilot_suggestions": 0,
+        "total_copilot_applied_suggestions": 1
+      }
+    ]
+  },
+  "pull_request_review_times": [],
+  "copilot_code_review": {
+    "total_comments_evaluated": 4,
+    "total_comments_addressed": 5,
+    "review_comments_by_severity": [
+      {
+        "severity": "high",
+        "total_comments_evaluated": 1,
+        "total_comments_addressed": 1
+      },
+      {
+        "severity": "medium",
+        "total_comments_evaluated": 2,
+        "total_comments_addressed": 2
+      },
+      {
+        "severity": "low",
+        "total_comments_evaluated": 1,
+        "total_comments_addressed": 0
+      }
+    ],
+    "review_comments_by_review_tier": [
+      {
+        "review_tier": "max",
+        "total_comments_evaluated": 4,
+        "total_comments_addressed": 3
+      }
+    ],
+    "review_comments_by_comment_type": [
+      {
+        "comment_type": "bug",
+        "total_comments_evaluated": 1,
+        "total_comments_addressed": 1
+      },
+      {
+        "comment_type": "custom",
+        "total_comments_evaluated": 2,
+        "total_comments_addressed": 1
+      },
+      {
+        "comment_type": "security",
+        "total_comments_evaluated": 1,
+        "total_comments_addressed": 1
+      }
+    ],
+    "review_comments_by_customization": [
+      {
+        "customization": "custom_instruction",
+        "total_comments_evaluated": 2,
+        "total_comments_addressed": 1
+      },
+      {
+        "customization": "none",
+        "total_comments_evaluated": 2,
+        "total_comments_addressed": 2
+      }
+    ],
+    "total_merged_no_human_change_request_after_review": 1
+  }
+}
