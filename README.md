@@ -46,3 +46,5 @@ The command reads a single local JSON file and makes no network requests. It ign
 ## Contributing
 
 Issues, fixtures, and pull requests are welcome. Please open issues at https://github.com/bde-labs/copilot-review-outcome-check/issues. Run `bash check` before submitting changes.
+
+Report bugs or request checks at https://github.com/bde-labs/copilot-review-outcome-check/issues. Ask questions and share fixtures at https://github.com/bde-labs/copilot-review-outcome-check/discussions.
